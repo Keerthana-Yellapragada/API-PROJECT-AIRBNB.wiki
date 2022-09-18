@@ -1,5 +1,5 @@
 
-## API Documentation for a Airbnb Clone
+## API Documentation for an Airbnb Clone
 
 ## USER AUTHENTICATION/AUTHORIZATION
 
