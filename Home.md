@@ -1,6 +1,6 @@
 Welcome to the AyrBnb wiki!
 
-Click on the links below to see more information about the project.
+Click on the links below to see more information on the project.
 
 
 * [API Routes](https://github.com/Keerthana-Yellapragada/API-PROJECT-AIRBNB/wiki/API-ROUTES)
