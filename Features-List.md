@@ -1,6 +1,7 @@
 
 
-## 1. Splash Page - Get all Spots
+## 1. Splash Page
+### Get all Spots
 
 
 ## 2. Auth
