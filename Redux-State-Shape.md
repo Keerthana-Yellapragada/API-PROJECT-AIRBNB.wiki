@@ -19,9 +19,6 @@ store = {
     spot: {  //  GET SPOT DETAILS OF A SPOT BY SPOT ID:
       spotInfo, // include all the spot's info/details
       SpotImages: [spotImages], // include associated spotimages objects as a nested array
-      Owner: {
-        ownerInfo, // include associated owner info as a nested obj
-      },
 
     },
 
