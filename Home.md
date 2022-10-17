@@ -1,4 +1,4 @@
-Welcome to the AyrBnb wiki!
+Welcome to the Keerbnb wiki!
 
 Click on the links below to see more information about the project.
 
