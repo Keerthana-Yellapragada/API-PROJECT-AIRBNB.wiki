@@ -1,9 +1,9 @@
 
-**# Landing Page**
+# Landing Page
 
 * Users can view all of the listings on the website on the homepage
 
-**# User Authentication**
+# User Authentication
 
 * New users can create an account with a username, email, and password.
 * Existing users can log in to their account with their username/email and password.
@@ -11,7 +11,7 @@
 * Users can log out of their account and be redirected to the homepage
 * Users must be logged in to access certain features such as creating a listing, leaving a review, etc.
 
-**# Listings**
+# Listings
 
 * Logged-in users can create a new listing by clicking the "Become a Host" button.
 * Every new listing must include an image that can be rendered as a preview image for the listing if the user chooses the option to do so
@@ -20,9 +20,9 @@
 * Users may update information on their listings by clicking the "Edit" button on the "Manage Listings" page.
 * Users may permanently delete any of their listings by clicking the "Delete" button on the "Manage Listings" page.
 
-**# Reviews**
+# Reviews
 
 * Logged-in users can leave a review on a listing that isn't their own. Each review must include a star rating between 1-5 and the review.
 * A logged-in user can view all their reviews by clicking "Manage Reviews" in the dropdown navigation menu.
-* A user can view all the reviews for a listing, the average rating, and number of reviews by visiting the listing's page.
+* A user can view all the reviews for a listing, the average rating, and the number of reviews by visiting the listing's page.
 * A logged-in user can delete his reviews by visiting "Manage Reviews" in the dropdown navigation menu. By clicking on "See Review", the user will be redirected to a page containing the review's details. The user can then click the "delete" button to permanently remove the review.
