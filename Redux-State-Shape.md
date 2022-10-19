@@ -2,17 +2,21 @@
 
 # AIRBNB REDUX STORE SHAPE:
 
-store = {
+## store = {
 
-  session: {
-     User: {}
-   },
-   spots: {
-    spotId: {spotInfo}
-   },
-  reviews: {
-   reviewId: {reviewInfo}
-   }
+###  session: {
+###     User: {userInfo}
+###   },
+###    spots: {
+###    spotId: {
+###       spotInfo
+###    }
+###    },
+###   reviews: {
+###   reviewId: {
+###        reviewInfo
+###    }
+###    }
 
-}
+### }
 
