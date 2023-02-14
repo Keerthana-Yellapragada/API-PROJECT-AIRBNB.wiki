@@ -36,5 +36,5 @@
 * Logged-in users can create a booking to stay at a rental. Each booking must have a start date and end date provided
 * Logged-in users can manage their existing bookings on their "Trips" page which can be accessed from the dropdown navigation menu.
 * Logged-in users can view all of their past and upcoming bookings on their "Trips" page.
-* Logged-in users can edit upcoming bookings by choosing the "Edit Reservation" option on their "Trips" page. By clicking "Edit Reservation", users will be redirected to a page containing the listing's information and details. 
+* Logged-in users can edit upcoming bookings by choosing the "Edit Reservation" option on their "Trips" page. By clicking "Edit Reservation", users will be redirected to a page containing the listing and existing booking's information and details. 
 * Logged-in users can cancel their reservations by clicking the "Cancel Reservation" button, which will cancel their reservation permanently. 
