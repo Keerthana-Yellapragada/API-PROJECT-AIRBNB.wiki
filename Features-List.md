@@ -28,3 +28,13 @@
 * Logged-in users can view all their reviews by clicking "Manage Reviews" in the dropdown navigation menu.
 * User can view all the reviews for a listing, the average rating, and the number of reviews by visiting the listing's page.
 * Logged-in users can delete their reviews by visiting "Manage Reviews" in the dropdown navigation menu. By clicking on "See Review", users will be redirected to a page containing the review's details. Users can then click the "delete" button to permanently remove their review.
+
+
+
+# Bookings
+
+* Logged-in users can create a booking to stay at a rental. Each booking must have a start date and end date provided
+* Logged-in users can manage their existing bookings on their "Trips" page which can be accessed from the dropdown navigation menu.
+* Logged-in users can view all of their past and upcoming bookings on their "Trips" page.
+* Logged-in users can edit upcoming bookings by choosing the "Edit Reservation" option on their "Trips" page. By clicking "Edit Reservation", users will be redirected to a page containing the listing's information and details. 
+* Logged-in users can cancel their reservations by clicking the "Cancel Reservation" button, which will cancel their reservation permanently. 
